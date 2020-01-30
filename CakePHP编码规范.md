@@ -22,7 +22,7 @@ vendor/bin/phpcs -p --extensions=php --standard=vendor/cakephp/cakephp-codesniff
 
 ```
 echo "alias cs='vendor/bin/phpcs -p --extensions=php --standard=vendor/cakephp/cakephp-codesniffer/CakePHP ./src ./tests ./config ./webroot'" >> ~/.zshrc
-``
+```
 
 然后使其生效：
 
