@@ -35,6 +35,7 @@ source ~/.zshrc
 由于框架都是基于Model来设计的，所以数据库的表名称已经具有实际意义，可以作为变量命名的基础。
 
 例如：
+
 ```
 // $usersTable 作为该table的实例
 $usersTable = TableRegistry::get('Users'); 
@@ -49,6 +50,7 @@ foreach ($users as $user) {
 ```
 
 关于单复数命名规再如分页：
+
 ```
 // 每页记录数
 $pageSize = 10;
@@ -62,6 +64,7 @@ $pages = $count / $pageSize;
 // 用单数表示当前页
 $page = $_GET['page'];
 ```
+
 用无意义的字母来命名变量使代码可读性很差，除非它仅仅只在循环内部一次性使用：
 ```
 for ($i = 0; $i < $pages; $i++) {
