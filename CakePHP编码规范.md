@@ -19,11 +19,13 @@ composer require --dev 'cakephp/cakephp-codesniffer:dev-master'
 vendor/bin/phpcs -p --extensions=php --standard=vendor/cakephp/cakephp-codesniffer/CakePHP ./src ./tests ./config ./webroot
 ```
 由于命令很长，可将其写入 ~/.zshrc 文件（已安装ohmyzsh）中简化为 cs 命令：
+
 ```
 echo "alias cs='vendor/bin/phpcs -p --extensions=php --standard=vendor/cakephp/cakephp-codesniffer/CakePHP ./src ./tests ./config ./webroot'" >> ~/.zshrc
 ``
 
 然后使其生效：
+
 ```
 source ~/.zshrc
 ```
